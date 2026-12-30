@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="referrer" content="no-referrer">
+<title>Continuum Remote</title>
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Continuum">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#121214">
+<link rel="stylesheet" href="/css/tokens.css?v=1.52.0">
+<link rel="stylesheet" href="/app.css?v=1.54.2">
+<link rel="stylesheet" href="/css/parity.css?v=1.52.0">
+<link rel="stylesheet" href="/css/shell.css?v=1.54.2">
+<link rel="stylesheet" href="/css/settings.css?v=1.54.0">
+<link rel="stylesheet" href="/css/picks.css?v=1.54.0">
+<link rel="stylesheet" href="/css/now_playing.css?v=1.54.0">
+<link rel="stylesheet" href="/css/remote.css?v=1.54.3">
+<link rel="stylesheet" href="/css/remote_wide.css?v=1.54.0">
+</head>
+<body>
+<a href="#view" class="skip-link">Skip to main content</a>
+<div id="app" class="shell" hidden>
+  <div class="main">
+    <div class="sticky-head" id="stickyHead">
+    <header class="top">
+      <div class="brand"><img class="logo" src="/icon-192.png" width="40" height="40" alt="Continuum">
+        <div class="brand-text"><h1 id="title">Continuum Studio &amp; Tools</h1><p class="brand-sub">Full interactive curation lab, shootout audit, and pulse diagnostics</p></div>
+      </div>
+      <div class="top-actions">
+        <button id="remoteBtn" class="btn sm" type="button" aria-label="Open Remote view" title="Full-screen Remote">Remote</button>
+        <button id="bell" class="btn sm bell" type="button" aria-label="Alerts" hidden>🔔 <span id="bellCount"></span></button>
+        <button id="headerMenuBtn" class="btn sm header-menu-btn" type="button" aria-label="More controls" aria-expanded="false" aria-controls="headerMenuTray">⋯</button>
+        <div id="headerMenuTray" class="header-menu-tray">
+          <span id="host" class="chip"></span>
+          <select id="theme" aria-label="Theme"></select>
+          <select id="mode" aria-label="Appearance">
+            <option value="auto">Auto</option><option value="dark">Dark</option><option value="light">Light</option>
+          </select>
+          <select id="experienceMode" aria-label="Workspace mode" title="Workspace mode">
+            <option value="essentials">Essentials</option><option value="advanced">Advanced</option>
+          </select>
+          <button id="logout" class="btn sm" type="button">Sign out</button>
+        </div>
+      </div>
+    </header>
+    <nav id="nav" class="nav" aria-label="Sections"></nav>
+    <div id="nowPlayingBar" class="np-bar" hidden></div>
+    </div>
+    <div class="body-split">
+      <nav id="subnav" class="subnav" aria-label="Settings sections" hidden></nav>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+</div>
+<div id="pair" class="pair" hidden>
+  <form id="pairForm" class="card">
+    <img class="logo big" src="/icon-192.png" width="64" height="64" alt="Continuum">
+    <h2>Pair this browser</h2>
+    <p class="muted">Enter the pairing code shown in the Continuum app, or paste the key or pairing link from iCloud Drive → Cadence → Remote → remote.json.</p>
+    <input id="pairKey" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="ABCD-EFGH" required>
+    <button class="btn primary" type="submit">Connect</button>
+    <p id="pairErr" class="err" role="alert"></p>
+  </form>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

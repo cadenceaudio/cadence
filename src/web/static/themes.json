@@ -1,0 +1,193 @@
+[
+  {
+    "id": "cadenceSignature",
+    "name": "Continuum Amber",
+    "subtitle": "Warm vacuum-tube amber & brushed copper",
+    "accent": "#D69438",
+    "accent2": "#BD7A52",
+    "surface": "#191512",
+    "cardBorder": "#38291e",
+    "badgeFill": "#291c13",
+    "shape": "soft",
+    "light": {
+      "canvas": "#EDE0CD",
+      "sidebar": "#E5D5BC",
+      "card": "#F8F2E6",
+      "border": "#D9C19E",
+      "badge_fill": "#E2CEAE",
+      "well": "#E4D4BA",
+      "text": "#1C1712"
+    },
+    "icon": "play.circle.fill"
+  },
+  {
+    "id": "electricPulse",
+    "name": "Mastering Console",
+    "subtitle": "Desaturated studio teal & slate blue",
+    "accent": "#42A8C2",
+    "accent2": "#618ABC",
+    "surface": "#121b20",
+    "cardBorder": "#213945",
+    "badgeFill": "#162832",
+    "shape": "soft",
+    "light": {
+      "canvas": "#D2E7EB",
+      "sidebar": "#C4DEE5",
+      "card": "#EAF4F7",
+      "border": "#A7CCD7",
+      "badge_fill": "#BBD9E2",
+      "well": "#C4DEE5",
+      "text": "#101A1D"
+    },
+    "icon": "slider.vertical.3"
+  },
+  {
+    "id": "vinylLounge",
+    "name": "Vinyl & Warm Tube",
+    "subtitle": "Rich bourbon terracotta & warm brass",
+    "accent": "#C76B57",
+    "accent2": "#C29961",
+    "surface": "#1e1614",
+    "cardBorder": "#402924",
+    "badgeFill": "#2c1a17",
+    "shape": "soft",
+    "light": {
+      "canvas": "#ECDAD4",
+      "sidebar": "#E4CDC5",
+      "card": "#F8EEEA",
+      "border": "#D6B5AA",
+      "badge_fill": "#DFC3B9",
+      "well": "#E3CCC4",
+      "text": "#1C1513"
+    },
+    "icon": "opticaldisc.fill"
+  },
+  {
+    "id": "synthwaveDusk",
+    "name": "Analog Synth Dusk",
+    "subtitle": "Muted amethyst violet & sunset rose",
+    "accent": "#9E75C7",
+    "accent2": "#BD7094",
+    "surface": "#1a1422",
+    "cardBorder": "#392548",
+    "badgeFill": "#271835",
+    "shape": "soft",
+    "light": {
+      "canvas": "#E4DBEE",
+      "sidebar": "#DACFE7",
+      "card": "#F3EEF8",
+      "border": "#C6B6D8",
+      "badge_fill": "#D3C5E3",
+      "well": "#D9CDE6",
+      "text": "#18141E"
+    },
+    "icon": "waveform.path.ecg"
+  },
+  {
+    "id": "nordicMinimalist",
+    "name": "Nordic Soundstage",
+    "subtitle": "Fjord slate indigo & cool ice mist",
+    "accent": "#7085C7",
+    "accent2": "#7A9EBD",
+    "surface": "#141722",
+    "cardBorder": "#25304a",
+    "badgeFill": "#192238",
+    "shape": "soft",
+    "light": {
+      "canvas": "#DADFEF",
+      "sidebar": "#CED6EA",
+      "card": "#EEF1F9",
+      "border": "#B5BFDC",
+      "badge_fill": "#C5CFE7",
+      "well": "#CED6EA",
+      "text": "#131620"
+    },
+    "icon": "hifispeaker.2.fill"
+  },
+  {
+    "id": "jadeAcoustics",
+    "name": "Studio Monitor Sage",
+    "subtitle": "Acoustic foam sage & seafoam slate",
+    "accent": "#52A88A",
+    "accent2": "#66999E",
+    "surface": "#131c19",
+    "cardBorder": "#223830",
+    "badgeFill": "#172822",
+    "shape": "soft",
+    "light": {
+      "canvas": "#D6E7E0",
+      "sidebar": "#C8DFD6",
+      "card": "#ECF5F1",
+      "border": "#ADCEC0",
+      "badge_fill": "#BFD9CF",
+      "well": "#C8DFD6",
+      "text": "#111B17"
+    },
+    "icon": "headphones"
+  },
+  {
+    "id": "minimalMonochrome",
+    "name": "Darkroom Monochrome",
+    "subtitle": "Neutral distraction-free studio grayscale",
+    "accent": "#FFFFFF",
+    "accent2": "#8E8E93",
+    "surface": "#141416",
+    "cardBorder": "#28282b",
+    "badgeFill": "#1e1e20",
+    "mono": true,
+    "shape": "soft",
+    "light": {
+      "canvas": "#f5f5f5",
+      "sidebar": "#fafafa",
+      "card": "#ffffff",
+      "border": "#e5e5e5",
+      "badge_fill": "#ecece8",
+      "well": "#f0ede8",
+      "accent": "#14151a",
+      "text": "#14151a"
+    },
+    "dark": {
+      "canvas": "#0a0a0b",
+      "sidebar": "#111113",
+      "card": "#141416",
+      "border": "#28282b",
+      "badge_fill": "#1e1e20",
+      "well": "#0e0e10",
+      "accent": "#FFFFFF",
+      "text": "#FFFFFF"
+    },
+    "icon": "circle.lefthalf.filled"
+  },
+  {
+    "id": "parchment",
+    "name": "Parchment & Charcoal",
+    "subtitle": "Warm tactile paper & darkroom charcoal",
+    "accent": "#8C5E3C",
+    "accent2": "#6B5B52",
+    "surface": "#1d1d1a",
+    "cardBorder": "#2c2c27",
+    "badgeFill": "#252521",
+    "shape": "sharp",
+    "card_radius": 4,
+    "control_radius": 4,
+    "light": {
+      "canvas": "#e5e4e0",
+      "sidebar": "#dedcd7",
+      "card": "#f5f4f0",
+      "border": "#d4d2cc",
+      "badge_fill": "#dedcd7",
+      "well": "#dedcd7",
+      "accent": "#8C5E3C"
+    },
+    "dark": {
+      "canvas": "#141412",
+      "sidebar": "#191916",
+      "card": "#1d1d1a",
+      "border": "#2c2c27",
+      "badge_fill": "#252521",
+      "well": "#161613",
+      "accent": "#D4A373"
+    },
+    "icon": "doc.plaintext.fill"
+  }
+]

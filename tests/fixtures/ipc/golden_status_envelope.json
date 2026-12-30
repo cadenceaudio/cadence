@@ -1,0 +1,61 @@
+{
+  "success": true,
+  "enable_plex": true,
+  "library_source": "plex",
+  "plex_configured": true,
+  "ai_configured": true,
+  "ai_provider": "gemini",
+  "gemini_configured": true,
+  "openai_configured": true,
+  "server_name": "Mac Studio",
+  "server_url": "http://plex.test:32400",
+  "machine_identifier": "c98919bb798cabf443aaae7bdf89a39610611bbf",
+  "has_pending_playlist": true,
+  "default_dual_compare": true,
+  "library_stats": {
+    "total_tracks": 47055,
+    "total_artists": 1331,
+    "total_albums": 4149,
+    "sonic_tracks": 46991,
+    "sonic_coverage_pct": 99.9,
+    "total_hours": 3288.0
+  },
+  "daily_pulse_status": {
+    "enabled": true,
+    "duration_minutes": 120,
+    "schedule_time": "07:00",
+    "model": "default",
+    "window_days": 7,
+    "completed_today": true,
+    "last_completed_date": "2026-10-26",
+    "last_completed_title": "[Pulse Daily] Monday",
+    "last_completed_at": "2026-10-26T09:22:37",
+    "pending_offline_push": false,
+    "last_status": "staged"
+  },
+  "ai_usage": {
+    "today_requests": 29,
+    "today_tokens": 424064,
+    "today_cost_usd": 0.059405,
+    "today_429_hits": 0,
+    "days30_requests": 36,
+    "days30_tokens": 535481,
+    "days30_cost_usd": 0.077669,
+    "days30_429_hits": 0,
+    "daily_limit": 250,
+    "limit_reached": false,
+    "models": [
+      {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "requests": 17,
+        "prompt_tokens": 163277,
+        "completion_tokens": 9836,
+        "total_tokens": 173113,
+        "estimated_cost_usd": 0.015195,
+        "last_used_at": "2026-10-26T10:40:09",
+        "last_status": "ok"
+      }
+    ]
+  }
+}

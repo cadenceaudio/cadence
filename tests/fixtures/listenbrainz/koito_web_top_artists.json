@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "item": {
+        "id": 1,
+        "musicbrainz_id": null,
+        "name": "Cathy Dennis",
+        "aliases": null,
+        "image": {
+          "xs": "/image/d74659f1-082c-4e55-b2d7-2536f0205619/64x64.webp",
+          "small": "/image/d74659f1-082c-4e55-b2d7-2536f0205619/128x128.webp"
+        },
+        "listen_count": 3,
+        "time_listened": 663,
+        "first_listen": 0,
+        "all_time_rank": 0
+      },
+      "rank": 1
+    }
+  ],
+  "total_record_count": 1,
+  "items_per_page": 5,
+  "has_next_page": false,
+  "current_page": 1
+}

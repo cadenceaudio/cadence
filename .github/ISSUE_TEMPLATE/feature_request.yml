@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest an improvement, integration, or new workflow
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target Platform
+      options:
+        - Both (macOS + Docker/Web)
+        - macOS App
+        - Docker / Web Remote
+        - Curation Engine / CLI
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Concise description of what you'd like Continuum to do.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case / Problem
+      description: What problem does this solve in your listening or homelab workflow?
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed Behavior (Optional)
+      description: How should this work in the UI, CLI, or playlists?

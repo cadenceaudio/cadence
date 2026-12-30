@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "created_at_iso": "2026-10-26T12:00:00+00:00",
+  "origin": "daily_pulse",
+  "prompt_used": "Daily Soundtrack for Monday",
+  "prompt": "Daily Soundtrack for Monday",
+  "routine_title": null,
+  "target_duration_minutes": 45,
+  "curation_mode": "balanced",
+  "active_slot": "A",
+  "title": "[Pulse Daily] Monday",
+  "rationale": "Melodic morning build with warm progression.",
+  "model": "gemini-3.5-flash",
+  "provider": "gemini",
+  "track_count": 2,
+  "duration_minutes": 8.8,
+  "tracks": [
+    {
+      "rating_key": 101,
+      "title": "Solaris Drift",
+      "artist": "Tycho",
+      "album": "Epoch",
+      "duration_ms": 245000,
+      "phase": "flow",
+      "reason": "Warm morning ambient opener",
+      "is_sonic_bridge": false,
+      "score": 9.5
+    },
+    {
+      "rating_key": 102,
+      "title": "Breathe",
+      "artist": "Telepopmusik",
+      "album": "Genetic World",
+      "duration_ms": 280000,
+      "phase": "flow",
+      "reason": "Downtempo momentum",
+      "is_sonic_bridge": false,
+      "score": 8.9
+    }
+  ],
+  "candidate_a": {
+    "model_id": "gemini-3.5-flash",
+    "provider": "gemini",
+    "playlist_title": "[Pulse Daily] Monday",
+    "rationale": "Melodic morning build with warm progression.",
+    "track_count": 2,
+    "duration_minutes": 8.8,
+    "tracks": [
+      {
+        "rating_key": 101,
+        "title": "Solaris Drift",
+        "artist": "Tycho",
+        "album": "Epoch",
+        "duration_ms": 245000,
+        "phase": "flow",
+        "reason": "Warm morning ambient opener",
+        "is_sonic_bridge": false,
+        "score": 9.5
+      },
+      {
+        "rating_key": 102,
+        "title": "Breathe",
+        "artist": "Telepopmusik",
+        "album": "Genetic World",
+        "duration_ms": 280000,
+        "phase": "flow",
+        "reason": "Downtempo momentum",
+        "is_sonic_bridge": false,
+        "score": 8.9
+      }
+    ],
+    "latency_ms": 1240,
+    "estimated_cost_usd": 0.00032
+  },
+  "candidate_b": {
+    "model_id": "gpt-4o-mini",
+    "provider": "openai",
+    "playlist_title": "[Pulse AI] ChatGPT Alternative",
+    "rationale": "Rhythmic drive and punchy dynamic pace.",
+    "track_count": 2,
+    "duration_minutes": 11.8,
+    "tracks": [
+      {
+        "rating_key": 201,
+        "title": "Teardrop",
+        "artist": "Massive Attack",
+        "album": "Mezzanine",
+        "duration_ms": 330000,
+        "phase": "flow",
+        "reason": "Sub-bass rhythm",
+        "is_sonic_bridge": false,
+        "score": 9.2
+      },
+      {
+        "rating_key": 202,
+        "title": "Angel",
+        "artist": "Massive Attack",
+        "album": "Mezzanine",
+        "duration_ms": 379000,
+        "phase": "flow",
+        "reason": "Heavy groove transition",
+        "is_sonic_bridge": true,
+        "score": 9.0
+      }
+    ],
+    "latency_ms": 1100,
+    "estimated_cost_usd": 0.00045
+  },
+  "alternative": {
+    "title": "[Pulse AI] ChatGPT Alternative",
+    "model": "gpt-4o-mini",
+    "provider": "openai",
+    "rationale": "Rhythmic drive and punchy dynamic pace.",
+    "track_count": 2,
+    "duration_minutes": 11.8,
+    "tracks": [
+      {
+        "rating_key": 201,
+        "title": "Teardrop",
+        "artist": "Massive Attack",
+        "album": "Mezzanine",
+        "duration_ms": 330000,
+        "phase": "flow",
+        "reason": "Sub-bass rhythm",
+        "is_sonic_bridge": false,
+        "score": 9.2
+      },
+      {
+        "rating_key": 202,
+        "title": "Angel",
+        "artist": "Massive Attack",
+        "album": "Mezzanine",
+        "duration_ms": 379000,
+        "phase": "flow",
+        "reason": "Heavy groove transition",
+        "is_sonic_bridge": true,
+        "score": 9.0
+      }
+    ],
+    "comparison_summary": "• **Option A (Gemini)**: Melodic and warm.\n\n• **Option B (ChatGPT)**: Deep rhythmic bass.\n\n• **The Trade-off**: Melody vs. sub-bass drive."
+  },
+  "comparison_summary": "• **Option A (Gemini)**: Melodic and warm.\n\n• **Option B (ChatGPT)**: Deep rhythmic bass.\n\n• **The Trade-off**: Melody vs. sub-bass drive.",
+  "judge_rationale": "• **Option A (Gemini)**: Melodic and warm.\n\n• **Option B (ChatGPT)**: Deep rhythmic bass.\n\n• **The Trade-off**: Melody vs. sub-bass drive.",
+  "judge_evaluation": {
+    "judge_model": "gemini",
+    "judge_rationale": "• **Option A (Gemini)**: Melodic and warm.\n\n• **Option B (ChatGPT)**: Deep rhythmic bass.\n\n• **The Trade-off**: Melody vs. sub-bass drive."
+  },
+  "daily_context_summary": {
+    "readiness": "high",
+    "hrv_ms": 54.0,
+    "weather": "Clear 60F"
+  }
+}

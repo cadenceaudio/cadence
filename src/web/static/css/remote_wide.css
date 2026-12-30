@@ -1,0 +1,133 @@
+/* Width-aware & landscape layout for #remote (iPads, landscape phones, wide windows) */
+@container remote (inline-size >= 640px) {
+  .remote-shell > * {
+    max-inline-size: 920px;
+  }
+  .remote-players {
+    justify-content: flex-start;
+  }
+  .remote-stage {
+    display: grid;
+    grid-template-columns: minmax(210px, min(42cqi, 360px)) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(20px, 3.5cqi, 38px);
+  }
+  .remote-art-wrap {
+    inline-size: 100%;
+    max-inline-size: 360px;
+    margin-inline: 0;
+  }
+  .remote-meta {
+    text-align: center;
+    padding-inline: 0;
+  }
+  .remote-title {
+    font-size: clamp(1.3rem, 2.2cqi, 1.65rem);
+  }
+  .remote-stars-card {
+    align-self: center;
+    align-items: center;
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    padding: 10px 14px;
+  }
+  .remote-stars-card .np-stars {
+    gap: 2px;
+  }
+  .remote-stars-card .np-star {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    font-size: 1.8rem;
+  }
+  .remote-transport {
+    justify-content: center;
+    gap: 28px;
+  }
+  .remote-unavailable {
+    text-align: center;
+  }
+  .remote-recent-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px 18px;
+  }
+  .remote-idle {
+    max-inline-size: 480px;
+    margin-inline: auto;
+  }
+}
+
+/* Short landscape phones: keep art + controls comfortably within one viewport while preserving >=44px touch targets */
+@media (max-height: 520px) and (min-width: 560px) {
+  .remote-shell {
+    padding-block: max(8px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-bottom, 0px));
+  }
+  .remote-top {
+    margin-block-end: 8px;
+  }
+  .remote-players {
+    margin-block-end: 8px;
+  }
+  .remote-stage {
+    grid-template-columns: minmax(200px, min(42cqi, 76dvh, 320px)) minmax(0, 1fr);
+    gap: 10px 24px;
+  }
+  .remote-details {
+    gap: 10px;
+  }
+  .remote-art-wrap {
+    max-inline-size: min(42cqi, 76dvh, 320px);
+  }
+  .remote-stars-card {
+    padding: 8px 12px;
+    gap: 2px;
+  }
+  .remote-transport {
+    gap: 24px;
+  }
+  .remote-stars-card .np-star {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    font-size: 1.7rem;
+  }
+  .remote-tbtn {
+    min-inline-size: 46px;
+    min-block-size: 46px;
+  }
+  .remote-tbtn.remote-play-btn {
+    min-inline-size: 56px;
+    min-block-size: 56px;
+  }
+  .remote-vol-slider {
+    block-size: 2rem;
+  }
+}
+
+/* Artwork fallback placeholder while loading or when art is absent */
+.remote-art-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.remote-art-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 3.2rem;
+  color: var(--muted);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.remote-art-wrap .remote-art {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+.remote-art-wrap.has-art .remote-art {
+  opacity: 1;
+}
+.remote-art-wrap.has-art .remote-art-fallback {
+  opacity: 0;
+}

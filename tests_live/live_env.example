@@ -1,0 +1,14 @@
+# Copy to ~/.config/cadence-dev/live.env and run: chmod 600 ~/.config/cadence-dev/live.env
+# Use a dedicated low-privilege test login on each server. Never commit the real file.
+# Hosts are read from the *_URL values: only those hosts are reachable during live tests.
+NAVIDROME_URL=http://navidrome.local:4533
+NAVIDROME_USER=cadence-test
+NAVIDROME_PASSWORD=change-me
+ENABLE_NAVIDROME=true
+# PLEX_URL=http://plex.local:32400
+# PLEX_TOKEN=
+# Jellyfin: create the key in Dashboard > API Keys. JELLYFIN_USER is the account playlists are created for.
+# JELLYFIN_URL=http://jellyfin.local:8096
+# JELLYFIN_API_KEY=change-me
+# JELLYFIN_USER=cadence-test
+# ENABLE_JELLYFIN=true

@@ -1,0 +1,186 @@
+/* Swift-matched Settings design system */
+
+.settings-stack { display: flex; flex-direction: column; gap: 16px; max-width: 980px; }
+
+/* Full-width segmented sub-tabs (Media Servers | Sonic & Crowd Graphs | Routing & Sync Rules) */
+.settings-subtabs {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 6px;
+  padding: 4px; background: var(--well); border: 1px solid var(--well-border); border-radius: 12px;
+}
+.settings-subtab {
+  display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 6px 12px;
+  border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--muted);
+  font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.14s; white-space: nowrap;
+}
+.settings-subtab:hover { color: var(--text); }
+.settings-subtab.active {
+  background: var(--surface); color: var(--text);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--card-border));
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
+}
+.sc-count {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 18px; padding: 0 6px;
+  border-radius: 99px; font-size: 0.72rem; font-weight: 700; background: var(--badge-fill); color: var(--muted);
+}
+.settings-subtab.active .sc-count {
+  background: color-mix(in srgb, var(--accent) 20%, transparent); color: var(--accent);
+}
+
+/* Swift-style Card & Header */
+.sc-card { padding: 18px 20px; margin: 0; }
+.sc-head {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line);
+}
+.sc-head-left { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1 1 240px; }
+.sc-icon-badge {
+  width: 34px; height: 34px; border-radius: 9px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+}
+.sc-icon-badge svg { display: block; width: 18px; height: 18px; }
+.sc-title-wrap { min-width: 0; }
+.sc-title { margin: 0; font-size: 0.98rem; font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
+.sc-sub { margin: 2px 0 0; font-size: 0.78rem; color: var(--muted); line-height: 1.35; }
+.sc-head-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex: none; }
+.sc-help-btn {
+  width: 28px; height: 28px; min-height: 28px; padding: 0; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.82rem;
+}
+
+/* 2-column aligned Grid form (shared left edges) */
+.sc-grid {
+  display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 12px 16px; align-items: start;
+}
+.sc-label { font-size: 0.84rem; font-weight: 500; color: var(--text); line-height: 1.35; padding-top: 7px; }
+.sc-control-col { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.sc-control-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 32px; }
+.sc-control-col select { width: auto; min-width: 220px; max-width: 100%; }
+.sc-control-col input[type="text"],
+.sc-control-col input[type="number"],
+.sc-control-col input[type="time"] {
+  min-height: 34px; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--well-border);
+  background: var(--input-bg); color: var(--text); font: inherit; font-size: 0.85rem; width: auto;
+}
+.sc-control-col input[type="text"] { min-width: 220px; max-width: 360px; }
+.sc-control-col input[type="number"] { width: 96px; }
+.sc-control-col input[type="time"] { min-width: 124px; }
+.sc-help { font-size: 0.74rem; color: var(--muted); line-height: 1.4; max-width: 620px; }
+.sc-divider { height: 1px; background: var(--line); margin: 14px 0; }
+
+/* Checkbox & description rows */
+.sc-check-stack { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+.sc-check-row { display: flex; align-items: flex-start; gap: 10px; }
+.sc-check-row input[type="checkbox"] {
+  margin: 2px 0 0; width: 16px; height: 16px; accent-color: var(--accent); flex: none; cursor: pointer;
+}
+.sc-check-title { font-size: 0.88rem; font-weight: 600; color: var(--text); cursor: pointer; display: block; margin: 0; }
+
+/* Morning / Afternoon / Evening Shift Cards */
+.sc-shift-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 4px 0 14px; }
+.sc-shift-box {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--well-border); background: var(--well);
+  display: flex; flex-direction: column; gap: 8px; min-width: 0;
+}
+.sc-shift-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sc-shift-name { display: inline-flex; align-items: center; gap: 6px; font-size: 0.83rem; font-weight: 600; }
+.sc-shift-box input[type="time"] {
+  width: 100%; min-height: 32px; padding: 4px 8px; border-radius: 7px; border: 1px solid var(--well-border);
+  background: var(--input-bg); color: var(--text); font: inherit; font-size: 0.84rem;
+}
+
+/* Duration Slider + Monospace Pill */
+.sc-slider-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; max-width: 540px; width: 100%; }
+.sc-slider-row input[type="range"] { flex: 1 1 160px; min-width: 120px; }
+.sc-slider-bound { font-size: 0.72rem; color: var(--muted); flex: none; }
+.sc-duration-pill {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; font-weight: 700;
+  padding: 4px 10px; border-radius: 7px; border: 1px solid rgba(255, 159, 10, 0.35);
+  background: rgba(255, 159, 10, 0.14); color: var(--text); width: auto; min-width: 0; min-height: 28px;
+}
+
+/* Segmented Controls */
+.sc-seg {
+  display: inline-flex; flex-wrap: wrap; background: var(--well); border: 1px solid var(--well-border);
+  border-radius: 9px; padding: 2px; gap: 2px; max-width: 100%;
+}
+.sc-seg button {
+  border: 0; background: transparent; color: var(--muted); padding: 5px 14px; font: inherit; font-size: 0.82rem;
+  font-weight: 600; border-radius: 7px; cursor: pointer; transition: all 0.14s; white-space: nowrap;
+}
+.sc-seg button:hover:not([disabled]) { color: var(--text); }
+.sc-seg button[aria-pressed="true"] {
+  background: var(--accent); color: var(--on-accent); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+}
+.sc-seg button[disabled] { opacity: 0.55; cursor: default; }
+
+/* Unified Catalog Telemetry Well */
+.sc-telemetry {
+  background: var(--well); border: 1px solid var(--well-border); border-radius: 10px;
+  padding: 12px 14px; margin-top: 12px; display: flex; flex-direction: column; gap: 8px;
+}
+.sc-telemetry-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.sc-metric { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sc-metric-label { font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+.sc-metric-val { font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sc-telemetry-foot { font-size: 0.74rem; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+/* Tag-chip inputs */
+.sc-chips-wrap { display: flex; flex-direction: column; gap: 6px; max-width: 460px; width: 100%; }
+.sc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.sc-chip-tag {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 99px;
+  background: var(--badge-fill); border: 1px solid var(--well-border); font-size: 0.78rem;
+}
+.sc-chip-x { background: none; border: 0; color: var(--muted); cursor: pointer; padding: 0; font-size: 0.85rem; line-height: 1; }
+.sc-chip-add { display: flex; gap: 6px; align-items: center; }
+.sc-chip-add input[type="text"] { flex: 1; min-width: 140px; }
+
+/* Collapsed provider bar & Theme palette gallery */
+.sc-collapsed-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 12px 18px; border: 1px solid var(--card-border); border-radius: var(--r-card, 24px); background: var(--surface);
+}
+.sc-palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.sc-palette-card {
+  text-align: left; padding: 12px; border-radius: 12px; border: 1px solid var(--well-border);
+  background: var(--well); color: var(--text); font: inherit; cursor: pointer;
+  display: flex; flex-direction: column; gap: 8px; transition: border-color 0.14s, transform 0.12s;
+}
+.sc-palette-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+.sc-palette-card.active {
+  border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--well));
+}
+.sc-swatches { display: flex; align-items: center; gap: 6px; }
+.sc-swatch-dot { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.18); flex: none; }
+.sc-swatch-tile { width: 22px; height: 14px; border-radius: 4px; border: 1px solid var(--card-border); flex: none; }
+
+/* AI Quota meter */
+.sc-meter { height: 7px; border-radius: 99px; background: var(--well-border); overflow: hidden; max-width: 340px; width: 100%; }
+.sc-meter-fill { height: 100%; border-radius: 99px; background: var(--accent); transition: width 0.25s; }
+
+/* Help & Setup Guide cards */
+.sc-help-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.sc-help-topic {
+  padding: 14px; border-radius: 12px; border: 1px solid var(--well-border); background: var(--well);
+  display: flex; flex-direction: column; gap: 6px;
+}
+.sc-help-topic h3 { margin: 0; font-size: 0.9rem; font-weight: 700; }
+.sc-help-topic p, .sc-help-topic li { margin: 0; font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
+.sc-help-topic ul { margin: 4px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+
+@media (max-width: 720px) {
+  .sc-grid { grid-template-columns: 1fr; gap: 6px; }
+  .sc-label { padding-top: 8px; }
+  .sc-control-col select, .sc-control-col input[type="text"] { width: 100%; max-width: 100%; min-width: 0; }
+  .sc-shift-grid { grid-template-columns: 1fr; }
+  .sc-telemetry-grid { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+}
+@media (max-width: 600px) {
+  .settings-subtabs {
+    display: flex; overflow-x: auto; scrollbar-width: none; gap: 4px;
+  }
+  .settings-subtabs::-webkit-scrollbar { display: none; }
+  .settings-subtab { flex: 0 0 auto; }
+}

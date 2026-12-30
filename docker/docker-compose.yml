@@ -1,0 +1,40 @@
+# Cadence Dedicated Host (Docker Compose)
+# Serves both:
+#   - Tier 1: Web Studio & Mobile #remote (iPad / iPhone / Browser)
+#   - Tier 2: Native Mac Companion RPC (/api/companion/* over HTTPS / Tailscale / Caddy)
+#
+# WARNING: PRIVATE LAN / VPN ONLY — DO NOT EXPOSE TO THE PUBLIC INTERNET
+#   Never port-forward 8765 or place this container (especially with CADENCE_HEADLESS_ADMIN=1)
+#   behind a public reverse proxy/tunnel. Use only on a trusted LAN or private VPN (Tailscale/WireGuard).
+#   Provided "as-is" under GPLv3 without warranty or liability.
+#
+# Quick start:
+#   1. Place your vault master passphrase in ./secrets/vault_passphrase (chmod 600)
+#   2. Copy your existing ~/Library/Application Support/Cadence contents into ./cadence-data (optional migration)
+#   3. Backups are written to ./cadence-backups:/backups (point this at a NAS or host backup path if desired)
+#   4. (Optional) Set CADENCE_HEADLESS_ADMIN=1 below to enable passphrase-gated Web UI vault/secret editing
+#   5. docker compose -f docker/docker-compose.yml up -d --build
+#   6. Pair a Mac Companion:
+#        docker compose -f docker/docker-compose.yml exec cadence python3 /app/cli_actions.py --pair-companion
+#   7. Pair an iPad/iPhone Web device:
+#        docker compose -f docker/docker-compose.yml exec cadence python3 /app/cli_actions.py --web-pair-code
+
+services:
+  cadence:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: cadence-host
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      - TZ=America/New_York
+      - CADENCE_APP_SUPPORT_DIR=/data
+      - CADENCE_BACKUP_DIR=/backups
+      - CADENCE_VAULT_PASSPHRASE_FILE=/run/secrets/vault_passphrase
+      # - CADENCE_HEADLESS_ADMIN=1  # Enable passphrase-gated Web UI vault/secret editing
+    volumes:
+      - ./cadence-data:/data
+      - ./cadence-backups:/backups
+      - ./secrets/vault_passphrase:/run/secrets/vault_passphrase:ro

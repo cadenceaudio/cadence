@@ -1,0 +1,5 @@
+{
+  "success": false,
+  "error": "Server unreachable: connection timeout (12s)",
+  "command": "test_plex"
+}

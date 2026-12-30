@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "time": "2026-12-04T15:47:57Z",
+      "track": {
+        "id": 3,
+        "title": "Everybody Move",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Cathy Dennis"
+          }
+        ],
+        "image": {
+          "xs": "/image/00000000-0000-0000-0000-000000000000/64x64.webp",
+          "small": "/image/00000000-0000-0000-0000-000000000000/128x128.webp"
+        }
+      }
+    },
+    {
+      "time": "2026-12-04T15:44:21Z",
+      "track": {
+        "id": 2,
+        "title": "Waterloo Sunset",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Cathy Dennis"
+          }
+        ],
+        "image": {
+          "xs": "/image/00000000-0000-0000-0000-000000000000/64x64.webp",
+          "small": "/image/00000000-0000-0000-0000-000000000000/128x128.webp"
+        }
+      }
+    },
+    {
+      "time": "2026-12-04T15:40:21Z",
+      "track": {
+        "id": 1,
+        "title": "Just Another Dream",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Cathy Dennis"
+          }
+        ],
+        "image": {
+          "xs": "/image/00000000-0000-0000-0000-000000000000/64x64.webp",
+          "small": "/image/00000000-0000-0000-0000-000000000000/128x128.webp"
+        }
+      }
+    }
+  ],
+  "total_record_count": 3,
+  "items_per_page": 5,
+  "has_next_page": false,
+  "current_page": 1
+}

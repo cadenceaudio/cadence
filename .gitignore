@@ -1,0 +1,92 @@
+# ==============================================================================
+# Cadence .gitignore
+# Sections: build/runtime junk, secrets and local data, editor/OS files, then a
+# maintainer-only block that mirrors .publicignore.
+# .gitignore only affects UNTRACKED files. Tracked internal files stay tracked in
+# the private repo; scripts/export_public.sh (see .publicignore) leaves them out
+# of the public snapshot.
+# ==============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Secrets and local data (never commit) ---
+.env
+.env.*
+!.env.example
+*.env
+!.env.example
+*.env.bak
+live.env
+credentials.env
+.vault_key
+vault.enc*
+tokens.enc.json
+web_remote.json
+web_devices.json
+remote.json
+remote-*.json
+*.token
+*.key
+*.pem
+*.p12
+*.cadencebackup
+data/
+scratch/
+# Runtime directories at the repo root only (src/state/ is source code).
+/state/
+/cache/
+/tls/
+.cadence/
+
+# --- Logs, databases, archives ---
+*.log
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.zip
+dist/
+
+# --- Build artifacts ---
+mac_companion/build/
+mac_companion/.build-obj/
+mac_companion/python_runtime/
+*.app
+*.dSYM/
+*.dmg
+*.pkg
+*.ipa
+*.xcarchive
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Package.resolved
+*.profraw
+
+# --- macOS and editors ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.idea/
+.vscode/
+
+# ==============================================================================
+
+# Local environment & scratch
+*.local.md
+scratch/

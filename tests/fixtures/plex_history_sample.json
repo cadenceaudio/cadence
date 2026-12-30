@@ -1,0 +1,63 @@
+{
+ "MediaContainer": {
+  "size": 7,
+  "Metadata": [
+   {
+    "accountID": 1,
+    "historyKey": "/status/sessions/history/26941",
+    "librarySectionID": "2",
+    "ratingKey": "63068",
+    "type": "track",
+    "viewedAt": 1793907774
+   },
+   {
+    "accountID": 1,
+    "historyKey": "/status/sessions/history/26942",
+    "librarySectionID": "2",
+    "ratingKey": "14583",
+    "type": "track",
+    "viewedAt": 1793907931
+   },
+   {
+    "accountID": 1,
+    "historyKey": "/status/sessions/history/26943",
+    "librarySectionID": "2",
+    "ratingKey": "42797",
+    "type": "track",
+    "viewedAt": 1793908135
+   },
+   {
+    "accountID": 1,
+    "historyKey": "/status/sessions/history/26944",
+    "librarySectionID": "2",
+    "ratingKey": "62401",
+    "type": "track",
+    "viewedAt": 1793908333
+   },
+   {
+    "accountID": 1,
+    "historyKey": "/status/sessions/history/26945",
+    "librarySectionID": "2",
+    "ratingKey": "42770",
+    "type": "track",
+    "viewedAt": 1793908542
+   },
+   {
+    "accountID": 2,
+    "historyKey": "/status/sessions/history/1",
+    "librarySectionID": "2",
+    "ratingKey": "999",
+    "type": "track",
+    "viewedAt": 1793907779
+   },
+   {
+    "accountID": 1,
+    "historyKey": "/status/sessions/history/2",
+    "librarySectionID": "1",
+    "ratingKey": "888",
+    "type": "movie",
+    "viewedAt": 1793907780
+   }
+  ]
+ }
+}
